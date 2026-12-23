@@ -1,0 +1,27 @@
+    .cards { position: absolute; right: 15px; bottom: 0; display: flex; gap: 20px; }
+.stats, .thumb { width: 280px; height: 280px; border-radius: var(--radius-card) var(--radius-card) 0 0; overflow: hidden; }
+
+.stats { padding: 40px; background: rgba(255, 255, 255, 0.18); backdrop-filter: blur(16px); }
+.stats strong { display: inline-block; font-family: var(--font-heading), sans-serif; font-size: 50px; line-height: 1; }
+.stats p { max-width: 170px; margin-top: 12px; line-height: 1.6; }
+.stats ul { margin-top: 45px; line-height: 1.75; }
+
+.thumb { position: relative; }
+.thumb img { object-fit: cover; transition: transform 0.8s var(--ease); }
+.thumb:hover img { transform: scale(1.1); }
+
+@media (max-width: 1599px) {
+  .cards { right: 40px; }
+  .stats, .thumb { width: 230px; height: 260px; }
+  .stats { padding: 28px; }
+}
+@media (max-width: 1199px) {
+  .cards { position: static; margin-top: 40px; }
+  .stats, .thumb { border-radius: var(--radius-card); }
+}
+@media (max-width: 767px) { .cards { right: auto; } }
+@media (max-width: 576px) {
+  .cards { flex-direction: column; }
+  .stats, .thumb { width: 100%; height: auto; }
+  .thumb { height: 200px; }
+}   

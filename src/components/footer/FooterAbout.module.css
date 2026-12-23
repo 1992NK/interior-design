@@ -1,0 +1,27 @@
+.about {
+  max-width: 320px;
+}
+
+.logo {
+  display: inline-block;
+  margin-bottom: 34px;
+}
+
+.text {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-style: normal;
+  line-height: 28px;
+}
+
+@media (max-width: 1199px) {
+  .logo {
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about {
+    grid-column: 1 / -1;
+  }
+}

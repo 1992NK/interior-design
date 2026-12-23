@@ -1,0 +1,81 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 689 / 520;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.preload {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.layer,
+.slide {
+  position: absolute;
+  inset: 0;
+}
+
+.image {
+  object-fit: cover;
+}
+
+/* mask left se right khulta hai */
+.animate {
+  animation: mask 0.6s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+/* image bhi left se slide hoti hai */
+.animate .slide {
+  animation: slide 0.6s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes mask {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes slide {
+  from { transform: translateX(-25%); }
+  to { transform: translateX(0); }
+}
+
+.caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+  width: min(420px, calc(100% - 40px));
+  padding: 30px;
+  border-radius: 5px;
+  background: rgba(40, 36, 36, 0.75);
+  backdrop-filter: blur(8px);
+}
+
+.text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  animation: fadeUp 0.5s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1399px) {
+  .caption { padding: 22px; }
+  .text { font-size: 15px; }
+}
+
+@media (max-width: 992px) {
+  .wrapper { aspect-ratio: 16 / 10; }
+}
+
+@media (max-width: 576px) {
+  .wrapper { aspect-ratio: 4 / 5; }
+  .caption { bottom: 12px; left: 12px; width: calc(100% - 24px); padding: 16px; }
+  .text { font-size: 13px; }
+}

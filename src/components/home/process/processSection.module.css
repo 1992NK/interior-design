@@ -1,0 +1,53 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 460px 0 140px;
+  background:
+    url("/images/homeprocess/sketch-bg.png") bottom center / 100% auto no-repeat,
+    linear-gradient(#f6f6f6 0 330px, #eeeeee 330px, #f1f1f1 100%);
+}
+
+.watermark {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  font-size: 420px;
+  font-weight: 700;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  opacity: 0.04;
+  pointer-events: none;
+  user-select: none;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 1599px) {
+  .section { padding-top: 420px; }
+  .watermark { font-size: 360px; }
+}
+
+@media (max-width: 1399px) {
+  .section { padding-top: 380px; }
+  .watermark { font-size: 320px; }
+}
+
+@media (max-width: 1199px) {
+  .section { padding: 0 0 100px; }
+  .watermark { font-size: 27vw; }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding-bottom: 80px;
+    background-size: auto 500px, auto;
+  }
+  .watermark { left: 15px; }
+}
+
+@media (max-width: 576px) {
+  .section { padding-bottom: 60px; }
+}

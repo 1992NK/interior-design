@@ -1,0 +1,36 @@
+.wrapper {
+  position: absolute;
+  top: 0;
+  right: max(0px, calc(50% - 735px));
+  width: 53%;
+  max-width: 996px;
+  transform: translateX(var(--shift, 0px));
+  transition: transform 0.5s ease-out;
+  pointer-events: none;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1199px) {
+  .wrapper {
+    position: relative;
+    right: auto;
+    width: 85%;
+    margin: 0 auto 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .wrapper { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wrapper {
+    transform: none;
+    transition: none;
+  }
+}

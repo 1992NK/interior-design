@@ -1,0 +1,9 @@
+.section {
+  padding: 0 0 50px;
+  background: #fff;
+  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  .section { padding: 50px 0 30px; }
+}

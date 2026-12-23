@@ -1,0 +1,32 @@
+.list { display: flex; gap: 34px; }
+.item { position: relative; }
+.link { display: flex; align-items: center; gap: 5px; padding: 12px 0; font-weight: 600; font-size: 16px; }
+
+/* text upar roll hota hai */
+.roll { display: block; overflow: hidden; line-height: 22px; }
+.roll span { display: block; position: relative; transition: transform 0.45s var(--ease); }
+.roll span::after { content: attr(data-text); position: absolute; top: 100%; left: 0; }
+.item:hover .roll span { transform: translateY(-100%); }
+
+.chevron { transition: transform 0.35s var(--ease); }
+.item:hover .chevron { transform: rotate(180deg); }
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: -20px;
+  min-width: 200px;
+  padding: 10px 0;
+  background: #1c1a18;
+  border-radius: var(--radius-card);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: 0.35s var(--ease);
+}
+.item:hover .dropdown, .item:focus-within .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+.dropdown a { display: block; padding: 9px 20px; transition: padding 0.3s var(--ease); }
+.dropdown a:hover { padding-left: 28px; }
+
+@media (max-width: 1399px) { .list { gap: 22px; } }
+@media (max-width: 1199px) { .nav { display: none; } }

@@ -1,0 +1,38 @@
+.slider {
+  --card: 23.7vw;
+  --gap: 24px;
+  --drop: 50px;
+  position: relative;
+  height: calc(var(--card) * 1.25 + var(--drop) + 130px);
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--card);
+  transform: translate(
+    calc(-50% + var(--offset) * (var(--card) + var(--gap))),
+    calc(var(--lowered) * var(--drop))
+  );
+  transition: transform 0.8s ease;
+}
+
+@media (max-width: 1199px) {
+  .slider { --card: 30vw; --gap: 20px; }
+}
+
+@media (max-width: 992px) {
+  .slider { --card: 40vw; --drop: 36px; }
+}
+
+@media (max-width: 767px) {
+  .slider { --card: 58vw; --gap: 16px; --drop: 24px; }
+}
+
+@media (max-width: 576px) {
+  .slider { --card: 78vw; --gap: 14px; --drop: 0px; }
+}

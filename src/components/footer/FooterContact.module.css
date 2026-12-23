@@ -1,0 +1,65 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.big {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-family: var(--font-heading, inherit);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 49px;
+  letter-spacing: -0.6px;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 8px;
+  margin: 100px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.socials li:not(:last-child)::after {
+  content: "-";
+  margin: 0 8px;
+  opacity: 0.5;
+}
+
+.socials a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 1399px) {
+  .big {
+    font-size: 25px;
+    line-height: 42px;
+  }
+
+  .socials {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .socials {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact {
+    grid-column: 1 / -1;
+  }
+
+  .big {
+    font-size: 22px;
+    line-height: 36px;
+  }
+}

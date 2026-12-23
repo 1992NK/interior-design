@@ -1,0 +1,10 @@
+.header { position: absolute; top: 0; left: 0; width: 100%; z-index: 20; }
+.row { display: flex; align-items: center; padding-top: 22px; padding-bottom: 22px; }
+.logo { display: flex; flex-shrink: 0; margin-right: 56px; }
+.logo img { width: 124px; height: auto; }
+
+@media (max-width: 1399px) { .logo { margin-right: 32px; } }
+@media (max-width: 576px) {
+  .row { padding-top: 15px; padding-bottom: 15px; }
+  .logo img { width: 105px; }
+}
