@@ -1,15 +1,15 @@
         export const aboutSpacesData = {
   badge: "STARTED IN 1991",
-  title: "Where Spaces Inspire, And",
-  highlight: "Design Comes Alive",
+  title: "Redefining Spaces Through Design ",
+  highlight: "And Purpose take shape",
   features: [
-    "Latest technologies",
-    "High-Quality Designs",
-    "5 Years Warranty",
-    "Residential Design",
+    "Functionality-Driven Design",
+    "Bespoke Design & Detailing",
+    "Technical Precision",
+    "End-to-End Project Management",
   ],
   description:
-    "Whether it’s your home, office, or a commercial project, we are always dedicated to bringing your vision to life. Our numbers speak better than words:",
+    "Whether it’s a thoughtfully designed residence or a sophisticated commercial space, we bring together creativity, functionality, and precision to shape spaces around the way you live and work. From the first concept to the final detail, every decision is guided by purpose, quality, and a commitment to bringing your vision to life.",
   button: { label: "More About Us", href: "/about" },
   watermark: "antra",
   background: "/images/homeabout/about-bg.webp",

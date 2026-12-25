@@ -19,7 +19,7 @@ ul { list-style: none; }
 h1, h2, h3 { font-family: var(--font-heading), sans-serif; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-.container { width: 100%; max-width: 1800px; margin: 0 auto; padding: 0 15px; }
+.container { width: 100%; max-width: 1640px; margin: 0 auto; padding: 0 15px; }
 .on-dark { color: #fff; }
 
 .textLight { color: #fff; }
@@ -41,6 +41,21 @@ h1, h2, h3 { font-family: var(--font-heading), sans-serif; }
 .accentText {
   color: #c59d5f;
 }
+
+.cardTitle {
+  transition: color 0.3s ease;
+}
+
+.hoverCard:hover .cardTitle {
+  color: #cba05e;
+}
+
+.circleText,
+.circleText * {
+  color: #000;
+}
+
+.goldText{color: #cba05c;}
 
 html.has-cursor, html.has-cursor * { cursor: none !important; }
 

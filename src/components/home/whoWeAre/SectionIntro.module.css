@@ -50,9 +50,10 @@
 
 .title {
   margin: 0;
-  font-size: 80px;
-  line-height: 86px;
-  letter-spacing: -2px;
+  font-size: 60px;
+  line-height: 66px;
+  letter-spacing: 0;
+  color: #131313; 
 }
 
 .line {

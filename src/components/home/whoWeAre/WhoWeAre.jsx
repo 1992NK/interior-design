@@ -7,13 +7,7 @@ import styles from "./WhoWeAre.module.css";
 const WhoWeAre = () => {
   return (
     <section className={styles.section}>
-      <Image
-        src="/images/whoWeAre/building.png"
-        alt=""
-        width={800}
-        height={650}
-        className={styles.background}
-      />
+      
 
       <div className={`container ${styles.content}`}>
         <SectionIntro {...intro} />

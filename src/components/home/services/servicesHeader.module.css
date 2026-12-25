@@ -43,11 +43,12 @@
 }
 
 .title {
-  max-width: 760px;
+  max-width: 900px;
   margin: 0;
   font-size: 60px;
   line-height: 1.1;
-  letter-spacing: -1.5px;
+  letter-spacing: 0;
+  color: #131313;
 }
 
 .description {

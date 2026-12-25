@@ -13,6 +13,7 @@
   font: inherit;
   text-align: left;
   cursor: pointer;
+  color: #131313;
 }
 
 .number {
@@ -24,10 +25,10 @@
 
 .name {
   flex: 1;
-  font-size: 36px;
+  font-size: 30px;
   font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.8px;
+  line-height: 36px;
+  letter-spacing: 0;
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
